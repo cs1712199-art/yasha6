@@ -1,0 +1,6 @@
+version: '3'
+services:
+  yasha-bot:
+    build: .
+    environment:
+      - TELEGRAM_TOKEN=${TELEGRAM_TOKEN}
